@@ -1,0 +1,35 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Roboto, Arial, sans-serif; color: #000; line-height: 1.6; }
+a { color: inherit; text-decoration: none; }
+.container { max-width: 1110px; margin: 0 auto; padding: 0 15px; }
+section { padding: 80px 0; text-align: center; }
+h2 { font-size: 32px; font-weight: 500; margin-bottom: 30px; }
+p { color: #828282; max-width: 540px; margin: 0 auto; }
+.btn { display: inline-block; margin-top: 40px; padding: 20px 40px; background: #34537a;
+       color: #fff; border: 0; text-transform: uppercase; letter-spacing: 2px; cursor: pointer; }
+
+header { display: flex; justify-content: space-between; align-items: center; padding: 40px 0; flex-wrap: wrap; gap: 20px; }
+.logo { font-size: 36px; font-weight: 900; color: #34537a; }
+nav a { margin-left: 30px; text-transform: uppercase; letter-spacing: 1px; }
+nav a:hover { color: #34537a; }
+
+.hero { background: #eef0f4; }
+.hero h1 { font-size: 48px; font-weight: 500; text-shadow: 0 4px 4px rgba(0,0,0,.25); margin: 60px 0 30px; }
+.hero section { padding-top: 0; }
+
+.stats { background: #34537a; color: #fff; display: flex; justify-content: space-around; flex-wrap: wrap; gap: 20px; padding: 60px 15px; }
+.stats b { display: block; font-size: 24px; }
+
+.contacts { background: #eef0f4; }
+form { max-width: 540px; margin: 30px auto 0; display: grid; gap: 20px; }
+input, textarea { padding: 15px 20px; border: 0; font: inherit; }
+textarea { height: 150px; }
+form .btn { justify-self: center; margin-top: 10px; }
+
+footer { background: #34537a; color: #fff; padding: 40px 0; }
+footer .container { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+@media (max-width: 600px) {
+  nav a { margin: 0 15px 0 0; }
+  .hero h1 { font-size: 34px; }
+}

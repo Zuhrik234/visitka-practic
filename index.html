@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Иванов Иван — визитка</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="hero">
+    <div class="container">
+      <header>
+        <a class="logo" href="#">WD</a>
+        <nav>
+          <a href="#about">Об авторе</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+      </header>
+      <section>
+        <h1>Дизайн и верстка</h1>
+        <p>Lorem Ipsum - это текст-"рыба", часто используемый в печати и вэб-дизайне.</p>
+        <a class="btn" href="#contacts">Написать мне</a>
+      </section>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="container">
+      <h2>Обо мне</h2>
+      <p>Lorem Ipsum является стандартной "рыбой" для текстов на латинице с начала XVI века.</p>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div><b>40+</b>проектов</div>
+    <div><b>40+</b>проектов</div>
+    <div><b>40+</b>проектов</div>
+  </div>
+
+  <section id="contacts" class="contacts">
+    <div class="container">
+      <h2>Хотите веб-сайт?</h2>
+      <p>Оставьте заявку, и я свяжусь с вами.</p>
+      <form onsubmit="event.preventDefault(); this.innerHTML = '<p>Спасибо! Сообщение отправлено.</p>';">
+        <input type="text" placeholder="Ваше имя" required>
+        <input type="email" placeholder="Ваш e-mail" required>
+        <textarea placeholder="Сообщение" required></textarea>
+        <button class="btn" type="submit">Отправить</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <b>Иванов Иван</b>
+      <span>(c) 2018. Все права защищены.</span>
+    </div>
+  </footer>
+
+</body>
+</html>
